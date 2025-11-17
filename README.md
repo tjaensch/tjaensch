@@ -1,6 +1,6 @@
 <h3 align="left">AI/ML Engineer located in the DC area</h3>
-<h4 align="left">Versatile, experienced software engineer and problem solver, specializing in building and maintaining solutions for enterprise cloud platforms. Medium author, certified in multiple AI/ML-related domains.<br>
-Occasionally, I review book proposals and drafts on AI, ML and Software Engineering topics (Manning, Packt).</h4>
+<p align="left">Versatile, experienced software engineer and problem solver, specializing in building and maintaining solutions for enterprise cloud platforms. Medium author, certified in multiple AI/ML-related domains.<br><br>
+Occasionally, I review book proposals and drafts on AI, ML and Software Engineering topics (Manning, Packt).</p>
 
 <!-- <p align="left"> <a href="https://twitter.com/tebugging" target="blank"><img src="https://img.shields.io/twitter/follow/tebugging?logo=twitter&style=for-the-badge" alt="tebugging" /></a> </p> -->
 
