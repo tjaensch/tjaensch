@@ -34,8 +34,11 @@ Occasionally, I review book proposals and drafts on AI, ML and Software Engineer
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=tjaensch&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="170" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tjaensch&layout=compact&theme=github_dark&hide_border=true&langs_count=8" height="170" alt="Top Languages"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=tjaensch&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="GitHub Stats"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tjaensch&layout=compact&theme=github_dark&hide_border=true&langs_count=8&exclude_repo=mlops-on-gcp,aquascope,phoenix-tjaensch-fork,mycosnp-nf,dbt-tutorial-course,complete-dbt-bootcamp-zero-to-hero" alt="Top Languages"/>
 </p>
 
 <p align="center">
