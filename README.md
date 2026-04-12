@@ -34,5 +34,5 @@ Occasionally, I review book proposals and drafts on AI, ML and Software Engineer
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=tjaensch&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
+  <img src="https://streak-stats.demolab.com/?user=tjaensch&theme=github-dark-blue&hide_border=true" alt="GitHub Streak"/>
 </p>
