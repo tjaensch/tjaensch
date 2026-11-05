@@ -24,6 +24,9 @@ Occasionally, I review book proposals and drafts on AI, ML and Software Engineer
 ### ✍️ Latest on Medium
 
 <!-- BLOG-POST-LIST:START -->
+- [Building a work briefing that remembers, with GitHub Copilot in VS Code](https://medium.com/@tebugging/building-a-work-briefing-that-remembers-with-github-copilot-in-vs-code-09cb5b415623?source=rss-2b792e9a784b------2)
+- [SDLC-CSI — Continuous Self-Improvement for the Software Development Life Cycle.](https://medium.com/@tebugging/sdlc-csi-continuous-self-improvement-for-the-software-development-life-cycle-b95c017bdd66?source=rss-2b792e9a784b------2)
+- [OpenAI LLM CLI Web Search](https://medium.com/@tebugging/openai-llm-cli-web-search-1f974bd3ead4?source=rss-2b792e9a784b------2)
 <!-- BLOG-POST-LIST:END -->
 
 [More on Medium](https://medium.com/@tebugging)
