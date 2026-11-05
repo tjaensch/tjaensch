@@ -4,30 +4,29 @@ Occasionally, I review book proposals and drafts on AI, ML and Software Engineer
 
 ---
 
-### 🛠️ Tech Stack
+### 🎓 Certifications
 
 <p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go"/>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Scala-DC322F?style=for-the-badge&logo=scala&logoColor=white" alt="Scala"/>
-  <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Bash"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
+  <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-generative-ai-developer-professional"><img src="https://images.credly.com/images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob" height="110" alt="AWS Certified Generative AI Developer - Professional" title="AWS Certified Generative AI Developer - Professional"/></a>
+  <a href="https://www.credly.com/org/google-cloud/badge/professional-machine-learning-engineer-certificatio"><img src="https://images.credly.com/images/05e71e7e-92a1-4821-8530-4176b2e3c4b4/image.png" height="110" alt="Google Cloud Professional Machine Learning Engineer" title="Google Cloud Professional Machine Learning Engineer"/></a>
+  <a href="https://www.credly.com/org/google-cloud/badge/generative-ai-leader-certification"><img src="https://images.credly.com/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob" height="110" alt="Google Cloud Generative AI Leader" title="Google Cloud Generative AI Leader"/></a>
+  <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-machine-learning-engineer-associate"><img src="https://images.credly.com/images/1a634b4e-3d6b-4a74-b118-c0dcb429e8d2/image.png" height="110" alt="AWS Certified Machine Learning Engineer - Associate" title="AWS Certified Machine Learning Engineer - Associate"/></a>
+  <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-solutions-architect-professional"><img src="https://images.credly.com/images/2d84e428-9078-49b6-a804-13c15383d0de/image.png" height="110" alt="AWS Certified Solutions Architect - Professional" title="AWS Certified Solutions Architect - Professional"/></a>
+  <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-devops-engineer-professional"><img src="https://images.credly.com/images/bd31ef42-d460-493e-8503-39592aaf0458/image.png" height="110" alt="AWS Certified DevOps Engineer - Professional" title="AWS Certified DevOps Engineer - Professional"/></a>
+  <a href="https://www.credly.com/org/google-cloud/badge/professional-cloud-devops-engineer-certification"><img src="https://images.credly.com/images/33f08b7e-fa6a-41cd-810a-21cc1c336f6d/image.png" height="110" alt="Google Cloud Professional Cloud DevOps Engineer" title="Google Cloud Professional Cloud DevOps Engineer"/></a>
+  <a href="https://www.credly.com/org/google-cloud/badge/professional-cloud-architect-certification"><img src="https://images.credly.com/images/71c579e0-51fd-4247-b493-d2fa8167157a/image.png" height="110" alt="Google Cloud Professional Cloud Architect" title="Google Cloud Professional Cloud Architect"/></a>
 </p>
-<p align="left">
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" alt="TensorFlow"/>
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangChain"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-  <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white" alt="Spark"/>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-</p>
-<p align="left">
-  <img src="https://img.shields.io/badge/GCP-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white" alt="GCP"/>
-  <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
-  <img src="https://img.shields.io/badge/dbt-FF694B?style=for-the-badge&logo=dbt&logoColor=white" alt="dbt"/>
-  <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch"/>
-</p>
+
+[All credentials on Credly](https://www.credly.com/users/thomas-jaensch/badges)
+
+---
+
+### ✍️ Latest on Medium
+
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
+
+[More on Medium](https://medium.com/@tebugging)
 
 ---
 
